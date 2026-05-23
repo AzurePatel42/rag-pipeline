@@ -112,13 +112,17 @@ def embed_documents(documents):
 # ---------------------------------------------------------
 # 5. STORE IN CHROMA
 # ---------------------------------------------------------
-def store_vectors_in_chroma(documents, vectors, persist_directory="chroma_db"):
-    logger.info(f"Storing {len(documents)} vectors into Chroma at {persist_directory}")
+def store_vectors_in_chroma(documents, vectors):
+    persist_dir = r"C:\azurepatel42_rag_project01\chroma_db"
+
+    logger.info(f"Storing {len(documents)} vectors into Chroma at {persist_dir}")
+
+    embeddings = OpenAIEmbeddings(model="text-embedding-3-small")
 
     db = Chroma(
         collection_name="rag_collection",
-        embedding_function=None,
-        persist_directory=persist_directory
+        embedding_function=embeddings,
+        persist_directory=persist_dir
     )
 
     for doc, vector in zip(documents, vectors):
@@ -129,24 +133,37 @@ def store_vectors_in_chroma(documents, vectors, persist_directory="chroma_db"):
         )
         logger.info(f"Stored chunk with metadata: {doc.metadata}")
 
-    db.persist()
     logger.info("ChromaDB storage complete")
-
     return db
+
+
+    for doc, vector in zip(documents, vectors):
+        db.add_texts(
+            texts=[doc.page_content],
+            embeddings=[vector],
+            metadatas=[doc.metadata]
+        )
+        logger.info(f"Stored chunk with metadata: {doc.metadata}")
+
+    logger.info("ChromaDB storage complete")
+    return db
+
 
 
 # ---------------------------------------------------------
 # 6. RETRIEVAL
 # ---------------------------------------------------------
-def retrieve_similar_chunks(query: str, persist_directory="chroma_db", k: int = 3):
+def retrieve_similar_chunks(query: str, k: int = 3):
     logger.info(f"Retrieving top {k} chunks for query: {query}")
+
+    persist_dir = r"C:\azurepatel42_rag_project01\chroma_db"
 
     embeddings = OpenAIEmbeddings(model="text-embedding-3-small")
 
     db = Chroma(
         collection_name="rag_collection",
         embedding_function=embeddings,
-        persist_directory=persist_directory
+        persist_directory=persist_dir
     )
 
     results = db.similarity_search(query, k=k)
@@ -155,6 +172,7 @@ def retrieve_similar_chunks(query: str, persist_directory="chroma_db", k: int = 
         logger.info(f"[Retrieved Chunk {i}] metadata={doc.metadata}")
 
     return results
+
 
 
 # ---------------------------------------------------------
