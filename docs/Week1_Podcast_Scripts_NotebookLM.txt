@@ -1,0 +1,590 @@
+AI FROM SCRATCH — 30-DAY PODCAST SERIES
+Week 1: The Big Picture — What Is AI, Really?
+Plain-text scripts for NotebookLM Audio Overview
+=====================================================
+
+
+=====================================================
+EPISODE 1 — DAY 1
+"Welcome to the Age of AI"
+Runtime: ~38 minutes
+=====================================================
+
+COLD OPEN
+
+Imagine you could clone your thinking. Not your body — just your mind. The way you reason, the way you write, the way you solve problems. Now imagine that clone was available 24 hours a day, never got tired, never got frustrated, and could work on ten things at once.
+
+That's not science fiction anymore. That's roughly what AI tools are starting to offer — and the people who understand how to use them are quietly getting a massive advantage over those who don't.
+
+Welcome to AI From Scratch. I'm your host, and over the next 30 days, we're going on a journey together. No jargon. No hype. No computer science degree required. Just clear, honest, practical learning — one episode at a time.
+
+Today is Day 1, and we're starting with the big picture: what AI actually is, why right now is the most important moment to understand it, and how you can start thinking about it in a way that will serve you for years.
+
+Let's go.
+
+
+SEGMENT 1 — WHY NOW? (5:00–18:00)
+
+Before we define AI, let's talk about timing. Because I think a lot of people sense that something big is happening — but they're not sure if it's real or just another tech hype cycle.
+
+Here's the honest answer: it's real. And here's the 60-second history that explains why.
+
+AI has existed as a field since the 1950s. For decades, it was mostly confined to universities and research labs. It could play chess. It could recognize patterns in very controlled settings. Impressive for the time, but not something that changed your daily life.
+
+Then, starting in the 2010s, something shifted. Better algorithms, more data, and dramatically more powerful computers came together in a way nobody had fully anticipated. AI started winning at Go — a game so complex that experts said machines would never beat humans. It started recognizing faces, translating languages, and detecting diseases in medical images.
+
+But even then, most of this was narrow AI — systems that could do one thing extremely well. The translation system couldn't play chess. The chess computer couldn't understand a sentence.
+
+Then came 2022 and 2023. Large language models — the technology behind ChatGPT, Claude, and Gemini — arrived at a scale and quality that genuinely surprised even the researchers who built them. These weren't narrow anymore. You could have a conversation with them. Ask them to write code, explain concepts, analyze documents, brainstorm ideas. They could switch between tasks the way a human generalist would.
+
+And the pace hasn't slowed down. In 2024 and 2025, these systems got dramatically better at reasoning, at understanding images and audio, at working on long complex tasks. We're not at the end of this — we're somewhere near the beginning.
+
+That's why now. Not because of hype. Because the capability crossed a threshold where it actually changes how work gets done.
+
+
+SEGMENT 2 — WHAT AI IS, AND THREE THINGS IT DEFINITELY ISN'T (18:00–28:00)
+
+Okay, so what is AI? Let's give it a real definition.
+
+Artificial Intelligence is the field of building computer systems that can perform tasks that typically require human-like reasoning — things like understanding language, recognizing patterns, making decisions, and generating content.
+
+The AI tools most people interact with today — ChatGPT, Claude, Gemini, Copilot — are built on something called large language models, or LLMs. These are systems trained on enormous amounts of text — essentially a huge portion of the written internet — that learned to understand and generate language by recognizing patterns at a massive scale.
+
+Now let me clear up three things AI is definitely not, because the misconceptions here actually get in the way of using it well.
+
+Misconception one: AI is not intelligent the way humans are. When an AI writes a brilliant paragraph or solves a math problem, it's not "thinking" in the way you and I think. It's doing extraordinarily sophisticated pattern matching. It has learned, from billions of examples, what good writing looks like, what correct math looks like, what a helpful answer looks like. That's different from genuine understanding — and knowing this difference helps you know when to trust AI and when to verify it.
+
+Misconception two: AI is not always right. This is critical. AI systems can and do produce incorrect information — sometimes confidently and convincingly. This is called hallucination, and we'll talk about it in detail on Day 5. For now, just remember: AI is a powerful tool, not an oracle.
+
+Misconception three: AI is not going to replace human judgment. At least not anytime soon, and probably not in the ways most people fear. What it's doing is automating the parts of knowledge work that are routine, repetitive, and formulaic — which frees humans up for the parts that require real judgment, creativity, relationship, and nuance. The people who will thrive are the ones who understand how to work alongside AI, not against it.
+
+
+SEGMENT 3 — WHY 2024 AND 2025 CHANGED EVERYTHING (28:00–35:00)
+
+Let's talk about what specifically shifted in the last couple of years, because I think it explains why AI is dominating conversations in every industry right now.
+
+Three things happened that together crossed a threshold.
+
+First, reasoning got dramatically better. Earlier versions of these models were good at generating text that sounded right. Newer versions can actually work through multi-step problems — they can plan, check their work, and catch their own mistakes. That opens up a whole new category of use cases.
+
+Second, context windows got enormous. A context window is how much text an AI can read and hold in mind at once. Early models could handle a few pages. Now we have models that can read entire books — hundreds of thousands of words — in a single session. That means you can hand an AI a 200-page document and have a real conversation about it.
+
+Third, AI became multimodal. It's no longer just text. You can show an AI a photo and ask it questions. You can give it a spreadsheet. You can speak to it. It can generate images, audio, video. The interface between humans and AI is becoming as rich and flexible as the interface between humans and other humans.
+
+Those three things together — better reasoning, bigger context, and multiple modalities — created a qualitative shift. Not just "AI is better at the same things." AI is now capable of entirely new categories of work.
+
+
+SEGMENT 4 — TODAY'S CHALLENGE (35:00–38:00)
+
+Before we wrap up Day 1, here's your first challenge — and I promise, all 30 of these are things you can actually do, not just think about.
+
+Today's challenge is simple: Ask an AI tool one question about your job or your daily life. Just one. It can be anything — how to handle a tricky situation at work, how to improve something you're working on, how to understand something you've been confused about.
+
+If you don't have a tool yet, go to claude.ai or chat.openai.com — both have free versions. Type your question. See what comes back.
+
+Don't judge it too hard. Don't overthink it. Just experience your first real interaction with the technology we're going to spend 30 days learning together.
+
+Come back tomorrow with a reaction — even if it's just "that was weird" or "that was surprisingly good." That reaction is your starting point.
+
+Tomorrow on Day 2, we're going inside the machine — how does an AI actually think? What's really happening when it generates a response? It's more fascinating than you'd expect, and understanding it will make you dramatically better at using these tools.
+
+See you then.
+
+
+=====================================================
+EPISODE 2 — DAY 2
+"How Does AI Actually Think?"
+Runtime: ~40 minutes
+=====================================================
+
+COLD OPEN
+
+Yesterday I gave you a challenge — ask an AI one question and come back with a reaction. If you did that, you might have noticed something. The response felt almost eerily human. Confident, articulate, organized. Maybe it surprised you with how good it was. Or maybe it said something slightly off, and you couldn't figure out why.
+
+Either reaction makes total sense — because what's happening inside an AI when it generates a response is both simpler and stranger than most people realize.
+
+Today we're going under the hood. No math, no code. Just a clear picture of how these systems actually work. Because here's the thing: the people who understand how AI thinks are the people who get consistently great results from it. And the people who treat it like a magic box end up frustrated when the magic doesn't work the way they expected.
+
+Let's open the box.
+
+
+SEGMENT 1 — TOKENS, PATTERNS, AND PROBABILITY (6:00–22:00)
+
+Here's the core idea, and I want you to really sit with this because it's both simple and profound.
+
+At its most basic level, a large language model is a next-word prediction machine.
+
+That's it. It looks at everything that's come before — your question, the conversation so far, its training — and it predicts: what word should come next? Then it predicts the next one. Then the next one. Word by word, it builds a response.
+
+Now I know what you're thinking: that sounds too simple to produce the kinds of responses we see. And you're right — the simplicity is in the description, not the execution. Because to predict the next word well across every topic, in every style, in every language, answering every kind of question — you need to have learned an almost incomprehensible amount about how language and knowledge work.
+
+Let me make this concrete. The AI doesn't work with whole words — it works with tokens. A token is roughly three-quarters of a word. Common short words like "the" or "is" are one token each. Longer or more complex words get broken into multiple tokens. "Unbelievable" might be three tokens: "un", "believ", "able."
+
+When you type a question, it gets converted into a sequence of tokens. The model processes those tokens, runs them through billions of mathematical operations, and produces a probability distribution — essentially a list of every possible next token and how likely each one is. It picks from the top of that list. That token gets added to the sequence, and the process repeats.
+
+This is why AI can occasionally produce a word that seems slightly off — it's choosing from probabilities, not from a dictionary of correct answers. And it's why the same prompt can produce slightly different responses each time — there's controlled randomness built into the selection process.
+
+But here's what's remarkable. From that simple loop — predict the next token, repeat — emerges the ability to write poetry, explain quantum physics, debug code, translate between languages, and hold nuanced conversations. The sophistication comes from the scale of training, not from the complexity of the mechanism.
+
+
+SEGMENT 2 — WHAT TRAINING DATA MEANS AND WHY IT MATTERS (22:00–30:00)
+
+So where does all this knowledge come from? How does a model learn to predict the next token across such a staggering range of topics?
+
+The answer is training data — and the scale of it is genuinely hard to wrap your head around.
+
+During training, these models are exposed to vast amounts of text. We're talking about large portions of the internet, books, academic papers, code repositories, forums, articles — hundreds of billions of words, maybe more. The model doesn't memorize this text like a database. Instead, it learns the patterns — the relationships between ideas, the structure of arguments, the conventions of different writing styles, the logic of how one sentence follows another.
+
+Think of it like this. If you read a million books, you wouldn't have memorized every sentence. But you'd have an extraordinarily refined sense of how language works, how ideas connect, what good writing sounds like, how to reason through a problem. That's roughly what training does for a language model — but at a scale no human could ever achieve.
+
+This is also why training data matters for your understanding of AI's limits. If a topic is well-represented in training data — say, Python programming, or marketing copy, or world history — the model will be very capable in that area. If a topic is underrepresented, niche, recent, or deliberately excluded, the model will be less reliable. Knowing this helps you calibrate when to trust AI fully and when to verify.
+
+
+SEGMENT 3 — THE STAGGERING SCALE (30:00–37:00)
+
+Let me give you a sense of scale, because I think it puts everything in perspective.
+
+When people talk about AI models having "billions of parameters," what does that actually mean?
+
+Parameters are the numerical values in a model that were adjusted during training to capture all those patterns we talked about. Think of them like knobs on an enormous mixing board. During training, each knob gets turned billions of times, by tiny amounts, until the overall system produces good predictions.
+
+GPT-3, released in 2020, had 175 billion parameters. At the time, this was mind-bending. Current frontier models are believed to have trillions. That's not a typo. Trillions of numerical values, each one encoding some sliver of pattern about how language and knowledge work.
+
+What does this mean practically? It means these models have, in some sense, absorbed an enormous amount of human knowledge and encoded it in a form they can draw on fluidly. When you ask about the French Revolution, the Roman Empire, how to negotiate a salary, how to structure a business plan, or how to comfort someone going through grief — there's something in those parameters that knows how to respond.
+
+That's not magic. It's math. But the math, at this scale, produces something that feels genuinely remarkable.
+
+
+SEGMENT 4 — TODAY'S CHALLENGE (37:00–40:00)
+
+Here's your Day 2 challenge, and it's a fun one.
+
+Pick five different sentence beginnings — things like "The best way to learn a new skill is...", or "If I could change one thing about how people communicate, I would...", or "The reason most businesses fail is..." — anything that interests you.
+
+Before you type each one into an AI, try to predict how the AI will complete it. Write down your prediction. Then compare.
+
+This exercise does two things. It builds your intuition for how AI generates text. And it starts developing your sense for where AI is predictable versus where it surprises you — which is exactly the information you need to become a skilled user.
+
+Tomorrow on Day 3, we're zooming out to look at the AI landscape. OpenAI, Anthropic, Google, Meta — there are dozens of companies and hundreds of tools. We'll cut through the noise and give you a clear map of who does what and why it matters for you.
+
+See you on Day 3.
+
+
+=====================================================
+EPISODE 3 — DAY 3
+"The AI Landscape — Who Are the Players?"
+Runtime: ~37 minutes
+=====================================================
+
+COLD OPEN
+
+Quick show of hands — metaphorically speaking. How many AI tools have you actually interacted with in the last month? If you stop and think about it, the number is probably higher than you'd guess. The AI embedded in your email. The recommendation system on your streaming service. The autocomplete in your phone's keyboard. The chatbot on a website you visited.
+
+AI is already everywhere. But the part that's new, the part we're focused on in this series, is the generative AI layer — the tools you actively talk to, prompt, and collaborate with. And in that space, the landscape has exploded.
+
+Today we're making sense of it. Who are the major players, what do they each do well, and how do you think about choosing the right tool for the right task?
+
+Let's map the territory.
+
+
+SEGMENT 1 — THE BIG FIVE (5:00–18:00)
+
+Let's start with the companies you need to know.
+
+OpenAI is where most people's AI journey begins. They created GPT-3, GPT-4, and ChatGPT — the tool that put AI in the mainstream consciousness. OpenAI's models have generally been the benchmark that others measure themselves against. Their ChatGPT product has the most users, the most integrations, and probably the most polished consumer experience. If you've used AI before this course, there's a good chance it was an OpenAI product.
+
+Anthropic is the company behind Claude — the AI you may have used if you've been to claude.ai. Anthropic was founded by former OpenAI researchers and has built a reputation for focusing on AI safety and producing models that are especially strong at nuanced reasoning, long document analysis, and careful, thoughtful responses. Claude is often the preference for people who do a lot of reading, writing, and research.
+
+Google has two major AI offerings. Gemini is their flagship AI assistant, deeply integrated with Google's ecosystem — Search, Docs, Gmail, and more. Google also has some of the most powerful AI models in the world, and their advantage is access to real-time information through search. They're also behind NotebookLM, which some of you will use in this series to turn these scripts into audio.
+
+Meta — the company behind Facebook and Instagram — has taken a different path. They've made their AI models open source, meaning anyone can download, modify, and use them for free. Their Llama series of models has become the foundation for thousands of custom AI applications built by developers and companies around the world.
+
+Mistral is a French AI company that's become a major player in the open-source space, producing highly capable models that are efficient enough to run on less powerful hardware. They're important to know because they represent the democratization of AI — putting serious capability in the hands of smaller teams and individual developers.
+
+There are dozens more — Cohere, AI21, xAI, and others — but these five give you the essential map.
+
+
+SEGMENT 2 — MODELS VS PRODUCTS VS PLATFORMS (18:00–28:00)
+
+Here's a distinction that trips a lot of people up: the difference between a model, a product, and a platform.
+
+A model is the underlying AI system — the trained neural network. GPT-4 is a model. Claude 3 is a model. Gemini 1.5 is a model. The model is the brain.
+
+A product is the consumer-facing interface built on top of a model. ChatGPT is a product built on GPT-4. Claude.ai is a product built on Anthropic's Claude models. These products add conversation history, file uploads, integrations, and user accounts on top of the raw model.
+
+A platform is what developers use to build their own products using these models. OpenAI's API, Anthropic's API, Google's API — these let developers take the underlying model and embed it in their own apps, workflows, and services. When a company's customer service chatbot answers your question, or when an app you use suggests text for you, there's usually a model accessed through a platform powering it.
+
+Why does this matter? Because the same underlying model can produce very different experiences depending on how it's been configured, what instructions it's been given, and what it's been connected to. The ChatGPT you use in the browser is the same model as the AI inside many other products — but it might behave quite differently depending on how that product has set it up.
+
+
+SEGMENT 3 — OPEN SOURCE VS CLOSED (28:00–35:00)
+
+One of the most important dividing lines in the AI landscape is open source versus closed source.
+
+Closed source models — like GPT-4 and Claude — are proprietary. You can use them through products and APIs, but you can't look inside them, download them, or modify them. The company controls the model and how it's used.
+
+Open source models — like Meta's Llama series and Mistral's models — are publicly released. Anyone can download the model weights, run them on their own hardware, fine-tune them on custom data, and build anything they want with them.
+
+For most everyday users, this distinction doesn't change your day-to-day experience much. You're using Claude.ai or ChatGPT, and whether the model underneath is open or closed doesn't affect how you interact with it.
+
+But it matters a lot for businesses and developers. Open source models can be deployed privately — your data never leaves your servers. They can be customized for specific industries. They can be run without ongoing API costs. This is why open source has become so important in enterprise AI adoption.
+
+As a learner, knowing this distinction helps you understand why some AI tools are free and some cost money, why some are more customizable than others, and why different companies have made very different strategic bets.
+
+
+SEGMENT 4 — TODAY'S CHALLENGE (35:00–37:00)
+
+Your Day 3 challenge: make a list of every AI tool you've interacted with in the last month. Think broadly — not just chatbots, but any tool where AI might be doing something under the hood. Email suggestions, autocomplete, recommendations, image filters, translation.
+
+Then group them by company. You might be surprised how many products trace back to just a few underlying providers.
+
+This is your personal AI ecosystem map. Keep it — we'll add to it as the series goes on.
+
+Tomorrow, Day 4, we go wide. We've talked mostly about language models — but AI comes in many flavors. Image AI, audio AI, video AI, reasoning AI. We'll map the whole territory and show you how these different types are starting to work together.
+
+See you on Day 4.
+
+
+=====================================================
+EPISODE 4 — DAY 4
+"Types of AI — Not All Intelligence Is Equal"
+Runtime: ~38 minutes
+=====================================================
+
+COLD OPEN
+
+In 1996, a computer called Deep Blue beat the world chess champion Garry Kasparov. It was a landmark moment — front-page news around the world. But here's the thing about Deep Blue: it could only play chess. Ask it to write a sentence, and it would fail completely. Ask it to recognize a face, hopeless. It was extraordinarily smart at one thing and completely useless at everything else.
+
+That's narrow AI — and for decades, that's what most AI was.
+
+What's changed in the last few years is the emergence of systems that are far more general — they can do many things, and they can do them together. But even today, it helps enormously to understand the different types of AI, what each one is good at, and how they're starting to connect.
+
+Today we're mapping the full territory.
+
+
+SEGMENT 1 — SEVEN TYPES OF AI (5:00–20:00)
+
+Let's go through the major types of AI you're likely to encounter, in plain language.
+
+Type one: Language AI. This is what we've been talking about — models that understand and generate text. ChatGPT, Claude, Gemini. They read, write, reason, summarize, translate, code. This is the most versatile type of AI available today and the one you'll use most.
+
+Type two: Image generation AI. These systems generate images from text descriptions. You type "a watercolor painting of a golden retriever sitting in a field of sunflowers at sunset" and the AI produces it. Tools like DALL-E, Midjourney, and Stable Diffusion live here. The quality has reached a point where generated images are genuinely difficult to distinguish from photographs.
+
+Type three: Image understanding AI. The flip side — systems that look at an image and understand what's in it. This is used in medical imaging to detect tumors, in self-driving cars to understand roads, and in consumer apps to let you point your camera at something and ask questions about it.
+
+Type four: Audio AI. Two directions here. Speech-to-text systems like Whisper turn spoken words into written text — essential for transcription, subtitles, and voice interfaces. Text-to-speech systems turn written text into natural-sounding audio. ElevenLabs can generate a voice that sounds indistinguishable from a real person.
+
+Type five: Video AI. This is the fastest-moving frontier right now. Systems like Sora from OpenAI and Runway can generate video clips from text descriptions. "A slow-motion shot of rain falling on a quiet city street at night" becomes an actual video. This has enormous implications for content creation, film, and advertising.
+
+Type six: Code AI. Specialized systems for writing, explaining, debugging, and improving code. GitHub Copilot, built on OpenAI's models, has become standard in software development — it can write entire functions based on a comment describing what you want.
+
+Type seven: Reasoning AI. The newest category. These are models specifically trained to think carefully through complex problems, check their own work, and arrive at well-reasoned answers. OpenAI's o-series models and Anthropic's extended thinking feature are examples. They're slower and more deliberate — and dramatically better at math, logic, and complex analysis.
+
+
+SEGMENT 2 — MULTIMODAL AI (20:00–30:00)
+
+Here's where things get really interesting. The latest generation of AI systems isn't limited to one type — they're multimodal, meaning they can work across multiple types of input and output in a single conversation.
+
+You can show Claude or GPT-4 a photo of your fridge and ask what meals you could make with what's in it. You can show it a chart and ask it to explain the trend. You can speak to it instead of typing. You can give it a PDF and then have a conversation about the contents.
+
+This is a qualitative shift in what AI can do. It means the interface between you and AI is becoming as natural and flexible as the interface between you and another person. You don't have to translate your world into text to use AI anymore — you can show it your world and ask questions directly.
+
+And the connections between modalities are becoming tighter. You can describe an image in text, generate a version with image AI, then ask language AI to write copy to accompany it. You can transcribe a meeting with audio AI, then use language AI to extract action items. The types of AI are becoming a connected toolkit, not separate tools.
+
+
+SEGMENT 3 — A REAL-WORLD CASE STUDY (30:00–36:00)
+
+Let me walk you through a real example that pulls multiple AI types together.
+
+Imagine you're a small business owner launching a new product — say, a handmade line of leather goods.
+
+You start with language AI. You give Claude or ChatGPT your product details and ask it to generate product descriptions for your website, social media captions, and email copy. That's type one — language AI.
+
+Then you use image generation AI. You describe the aesthetic you're going for — "rich dark leather, warm studio lighting, minimal elegant background" — and generate product lifestyle images before your real photography is ready. That's type two.
+
+You record a short video explaining your brand story. You use audio AI to transcribe it perfectly. That's type four. Then you use language AI again to turn that transcript into a blog post and an email newsletter.
+
+Finally, you use code AI to help you add a simple product search feature to your website, even though you've never written code before. That's type six.
+
+One product launch. Four types of AI. And you, a small business owner with no technical background, able to produce what used to require a team of specialists.
+
+That's the opportunity.
+
+
+SEGMENT 4 — TODAY'S CHALLENGE (36:00–38:00)
+
+Today's challenge connects two AI types deliberately.
+
+Step one: Generate an image using any image AI tool — DALL-E inside ChatGPT works, or you can try Ideogram which has a free tier. Describe something you find visually interesting.
+
+Step two: Take that generated image and upload it to Claude or ChatGPT. Ask the AI to describe what it sees, tell you what mood it conveys, and suggest a caption for it.
+
+You've just done a multimodal loop — text to image, image back to text. That's the connected AI toolkit in action. Notice how the two experiences feel different, and how they complement each other.
+
+Day 5 tomorrow is one of the most important episodes of the whole series. We're having the honest conversation — what AI actually cannot do, why hallucinations happen, and how to be a genuinely smart, critical AI user. Don't skip this one.
+
+See you then.
+
+
+=====================================================
+EPISODE 5 — DAY 5
+"What AI Can't Do — The Honest Conversation"
+Runtime: ~39 minutes
+=====================================================
+
+COLD OPEN
+
+I want to start today with a true story.
+
+In 2023, a lawyer in New York used ChatGPT to help prepare a legal brief. The brief cited six court cases as precedents — real-sounding cases with real-sounding names and detailed rulings. There was just one problem. None of them existed. ChatGPT had invented them completely. Made-up case names, made-up citations, made-up legal reasoning — all stated with complete confidence.
+
+The lawyer didn't verify them. The brief was submitted. A judge noticed. The lawyer faced sanctions, a public reprimand, and a requirement to pay the opposing party's costs.
+
+Now, this isn't a story about AI being bad. It's a story about AI being misunderstood. If you know what AI can and cannot do, this mistake becomes nearly impossible to make. And that's exactly what today is about.
+
+We're having the honest conversation that a lot of AI courses skip.
+
+
+SEGMENT 1 — HALLUCINATIONS EXPLAINED (6:00–20:00)
+
+The word "hallucination" in AI refers to when a model generates information that is factually incorrect — but presents it with complete confidence. No hedging, no uncertainty. Just wrong, stated as right.
+
+Why does this happen? Remember what we covered on Day 2: AI is a next-token prediction system. It's generating text that is statistically likely to follow what came before — based on patterns in its training data. It doesn't have a separate fact-checking mechanism running in parallel. It doesn't "know" that a court case is real versus made up. It knows what a real-sounding court case citation looks like, and it generates one.
+
+This is a fundamental property of how these systems work, not a bug that will be fully fixed with the next version. It's being reduced significantly — newer models hallucinate far less than older ones — but it will never be zero.
+
+Here's how to spot hallucinations and protect yourself.
+
+Be most skeptical about specific claims — names, dates, statistics, citations, and quotes. These are exactly the kinds of details AI tends to invent most confidently. General explanations and concepts are usually more reliable than specific facts.
+
+Verify anything with real consequences. Medical information, legal information, financial information, historical facts you'll repeat publicly — always verify from a primary source. AI is a starting point, not an endpoint for high-stakes information.
+
+Ask AI to express its confidence. You can literally prompt: "How confident are you in this answer? Where should I verify?" Good models will tell you where they're less certain.
+
+Use AI tools with web search integration for factual questions. Perplexity, ChatGPT with web search enabled, Claude with search — these pull real information and cite their sources, which dramatically reduces hallucination risk on factual queries.
+
+
+SEGMENT 2 — FIVE THINGS AI GENUINELY CANNOT DO (20:00–30:00)
+
+Let's go through five genuine limitations — not temporary ones that will be fixed soon, but structural ones rooted in how these systems work.
+
+One: AI cannot know what happened after its training cutoff. Every model has a knowledge cutoff — a date after which it doesn't have information because it wasn't trained on it. For most current models, this is somewhere in 2024. If you ask about something that happened last week, it doesn't know. If it tries to answer anyway, it's guessing.
+
+Two: AI cannot access your private information unless you give it. Your emails, your documents, your calendar, your files — AI doesn't have access to any of this unless you explicitly share it in the conversation. This is why the people getting the most value from AI are the ones who have learned to give it good context.
+
+Three: AI cannot reliably do precise arithmetic or long calculations on its own. I know this sounds strange — computers are good at math. But language models generate numbers the same way they generate words — statistically. For complex calculations, they can and do make errors. The solution is to ask AI to write code that does the calculation, then run the code. That's reliable. AI doing arithmetic in its head is not.
+
+Four: AI cannot maintain memory across conversations by default. When you start a new chat, the AI doesn't remember your previous conversations unless the product has built in a memory feature. This is why you often feel like you're starting over — because you are. We'll talk about how to work around this with tools like Claude Projects.
+
+Five: AI cannot make real-world decisions or take actions without tools. A language model, on its own, can only generate text. It can't send your email, book your appointment, or execute your code. AI agents — which we'll discuss in Week 4 — are starting to change this, but it's important to understand what the model itself can and can't do.
+
+
+SEGMENT 3 — HOW TO BE A CRITICAL AI USER (30:00–36:00)
+
+Being a critical AI user isn't about being skeptical of AI — it's about being smart with it. Here's a practical framework.
+
+Think of AI as a brilliant first draft machine, not a source of truth. Whatever AI gives you is a starting point. Your job is to evaluate it, fact-check what matters, and improve what doesn't fit.
+
+Apply domain-specific skepticism. In areas you know well, you'll catch AI errors quickly. In areas you don't know well, you're more vulnerable to confident-sounding misinformation. This is the paradox of AI: it's most dangerous when you're learning about something new, which is exactly when you're least equipped to spot errors.
+
+Use multiple sources for important information. Don't ask one AI one question and act on it. Cross-reference. Check the primary source. Ask a second AI tool the same question and see if they agree.
+
+Verify specific details, trust general reasoning. AI is generally good at explaining how something works, what concepts mean, how to approach a problem. It's less reliable on specific names, numbers, dates, and citations. Know which kind of information you're dealing with.
+
+
+SEGMENT 4 — TODAY'S CHALLENGE (36:00–39:00)
+
+Today's challenge is your calibration exercise.
+
+Pick a topic you know well — your profession, a hobby, a subject you studied. Ask an AI tool a question in that domain, something where you already know the right answer or at least have a strong sense of it.
+
+Find one thing it gets wrong. Not to criticize AI — but to experience firsthand what a hallucination or oversimplification looks like. This builds the healthy skepticism that makes you a sophisticated user rather than someone who just believes everything AI says.
+
+Write down what it got wrong and why you think that happened. That's your Day 5 insight.
+
+Tomorrow, Day 6, we're exploring something a little different — the psychology of thinking alongside AI. Is AI making us smarter or lazier? What does it mean to have a co-pilot for your thinking? It's one of the most interesting conversations in this whole series.
+
+See you on Day 6.
+
+
+=====================================================
+EPISODE 6 — DAY 6
+"AI and Your Brain — Thinking With a Co-Pilot"
+Runtime: ~37 minutes
+=====================================================
+
+COLD OPEN
+
+Let me ask you something. When calculators became widely available, did people stop being able to do math?
+
+Kind of. People stopped doing certain kinds of arithmetic by hand — the tedious, error-prone stuff. But mathematical thinking — understanding what calculation to run, interpreting the result, applying it to a problem — that didn't go away. If anything, it became more important, because you could do more complex work in less time.
+
+Here's the question I want to explore today: is the same thing happening with AI and thinking? Are we offloading the right things? And what does it mean to stay genuinely sharp as a thinker while using AI as a daily tool?
+
+This is Day 6, and it's one of my favorite episodes of the whole series.
+
+
+SEGMENT 1 — COGNITIVE OFFLOADING (5:00–18:00)
+
+Psychologists have a term for what happens when we use tools to extend our thinking: cognitive offloading. We've been doing it forever. Writing things down is cognitive offloading — we don't have to hold everything in working memory if we can write it down. GPS is cognitive offloading — we don't have to build and maintain a mental map of the city. Calculators are cognitive offloading — we don't have to do arithmetic in our heads.
+
+Cognitive offloading is not inherently bad. In fact, it's usually a feature of human intelligence, not a bug. By outsourcing certain mental tasks to tools, we free up cognitive capacity for higher-level thinking.
+
+The question is: what are we offloading, and what are we keeping?
+
+The research on this is genuinely nuanced. Studies have shown that when people use GPS all the time, their spatial memory — their ability to navigate without a map — does decline somewhat. That's a real cost. But they also arrive at destinations faster, more reliably, with less stress. Whether that trade is worth it depends on what you value and what navigation skill you actually need.
+
+The same framework applies to AI. If you're using AI to write all your first drafts without ever engaging with the content, your writing muscles will atrophy. If you're using AI to generate ideas without ever developing your own idea-generation capabilities, that's a real cost.
+
+But if you're using AI to handle the mechanical, time-consuming parts of writing — fixing grammar, improving flow, formatting — while you focus on the thinking, the argument, the insight — that's a smart trade.
+
+The key is intentionality. Know what you're offloading and why.
+
+
+SEGMENT 2 — THE COLLABORATION MINDSET (18:00–28:00)
+
+The most useful reframe I can offer you is this: don't think of AI as an answer machine. Think of it as a thinking partner.
+
+An answer machine, you just query and accept the output. You ask, it answers, you move on. You're passive.
+
+A thinking partner, you engage with. You push back. You bring your own perspective. You use the partner's ideas as raw material, not finished product. You end up somewhere neither of you would have reached alone.
+
+The best AI users I've observed treat it exactly like a brilliant colleague. They brief it carefully, they engage with what comes back critically, they iterate, they combine AI's output with their own judgment. They are more active, not less, because of AI — because AI is giving them more to engage with, more angles to consider, more options to evaluate.
+
+This is the collaboration mindset. And it produces dramatically better results than either using AI as an oracle or not using it at all.
+
+There's also an important point here about skill development. If you're trying to learn something new, using AI to do it for you is counterproductive. But using AI as a tutor — asking it to explain, to quiz you, to show you examples, to give you feedback on your attempts — is one of the most powerful learning tools ever invented. Same technology, completely different relationship to it.
+
+
+SEGMENT 3 — THREE HABITS OF SMART AI USERS (28:00–35:00)
+
+Let me give you three concrete habits that distinguish smart AI users from passive ones.
+
+Habit one: Think first, then ask. Before you open an AI tool for a hard problem, spend two minutes thinking about it yourself. Write down your initial thoughts. Then bring those thoughts to the AI. You'll ask a better question, you'll engage more critically with the answer, and you'll retain more of the insight because you've already engaged your own thinking.
+
+Habit two: Use AI to challenge your thinking, not just confirm it. Ask AI to steelman the opposite of your position. Ask it what you might be missing. Ask it to play devil's advocate. The easiest thing AI can do is validate whatever you already think. The most valuable thing it can do is show you what you haven't considered.
+
+Habit three: Stay in the driver's seat. AI generates options — you make decisions. AI drafts — you refine and finalize. AI researches — you evaluate and verify. Keep the agency in your hands. The moment you start just accepting and forwarding whatever AI produces without your own layer of judgment, you've stopped being a collaborator and started being a middleman.
+
+
+SEGMENT 4 — TODAY'S CHALLENGE (35:00–37:00)
+
+Your Day 6 challenge is built around habit one.
+
+For your next meaningful AI interaction — something where you actually care about the quality of the result — write your own answer first. Even two sentences, even rough. What do YOU think? What's YOUR instinct?
+
+Then bring it to AI. See what AI adds, what it contradicts, what it misses that you had. Notice the difference in your engagement when you've already invested your own thinking versus when you go to AI cold.
+
+That practice, repeated consistently, is what keeps your thinking sharp while you use AI every day.
+
+Tomorrow is Day 7 — our Week 1 wrap-up. We consolidate everything, we answer the most common beginner questions, and I tell you what's coming in Week 2: getting genuinely hands-on with the tools.
+
+See you then.
+
+
+=====================================================
+EPISODE 7 — DAY 7
+"Week 1 Recap — Your AI Foundation"
+Runtime: ~35 minutes
+=====================================================
+
+COLD OPEN
+
+Seven days. Six big ideas. And here's what I want you to realize before we start today's episode: you now know more about AI than the vast majority of people who use it every day.
+
+Most people use AI the way they use a microwave — they know how to press the buttons, they don't know what's happening inside, and they get inconsistent results that they can't explain or improve.
+
+You're different now. You understand what AI actually is. You know how it generates responses. You can name the major players and explain what makes them different. You know the difference between image AI, language AI, reasoning AI. You know what hallucinations are and how to protect yourself. And you've started thinking about what it means to collaborate with AI intelligently rather than just use it passively.
+
+That's a real foundation. Let's cement it.
+
+
+SEGMENT 1 — THE WEEK 1 SPEED RECAP (5:00–18:00)
+
+Day 1: We established why now is the moment. AI isn't a new concept, but the capabilities that emerged in 2022 and accelerated through 2024 and 2025 represent a genuine threshold crossing — better reasoning, bigger context windows, and multimodal capability combined to create something qualitatively new. And we defined AI honestly: not magic, not dangerous superintelligence, but a powerful pattern-matching system that, at sufficient scale, can do things that look remarkably like understanding.
+
+Day 2: We went inside the machine. Tokens, next-word prediction, training data at incomprehensible scale. The core insight: AI generates text by predicting what comes next, based on patterns learned from billions of words. This simple mechanism, at massive scale, produces remarkable results — and it also explains why AI can be wrong in specific, predictable ways.
+
+Day 3: We mapped the landscape. OpenAI, Anthropic, Google, Meta, Mistral — the major players and what each brings. The distinction between models, products, and platforms. Open source versus closed source and why it matters. You now have a mental map of the AI ecosystem instead of just a collection of random tools.
+
+Day 4: We expanded to the full range of AI types. Language, image generation, image understanding, audio, video, code, and reasoning AI. And we saw how multimodal AI is connecting these into a single flexible toolkit. The real-world case study of launching a product with four types of AI showed what's actually possible today, for non-technical people.
+
+Day 5: The honest conversation. Hallucinations — what they are, why they happen structurally, and how to protect yourself. Five genuine limits of current AI: knowledge cutoffs, no access to private data, unreliable arithmetic, no cross-conversation memory by default, and no real-world action without tools. And a framework for being a critical, smart AI user rather than a credulous one.
+
+Day 6: The psychology of thinking with AI. Cognitive offloading — what we should and shouldn't outsource. The collaboration mindset — AI as thinking partner, not answer machine. And three habits: think first, use AI to challenge rather than confirm, and stay in the driver's seat.
+
+Six episodes. One foundation.
+
+
+SEGMENT 2 — THE FIVE MOST COMMON BEGINNER QUESTIONS (18:00–28:00)
+
+Let me answer the five questions I hear most often from people at this stage.
+
+Question one: Is the free version of these tools good enough, or do I need to pay?
+
+For learning, yes, the free versions are absolutely good enough. ChatGPT's free tier, Claude's free tier, Gemini's free tier — all let you have real conversations, generate content, and build your skills. The paid versions give you faster responses, access to more powerful models, higher usage limits, and extra features like file uploads and longer context. As you develop a sense of what you use AI for regularly, you can decide if upgrading makes sense. But start free.
+
+Question two: Is my data private when I use these tools?
+
+The honest answer is: it depends on the product and your settings. Most consumer AI tools use your conversations to improve their models by default, unless you opt out. ChatGPT and Claude both let you turn off training in settings. For sensitive professional information — client data, financial information, anything confidential — be careful. Some enterprise versions of these tools offer stronger privacy guarantees. Know what you're sharing.
+
+Question three: Will AI replace my job?
+
+This is the question everyone is really asking. The honest answer is: some jobs will be significantly changed, some tasks within most jobs will be automated, and new roles are emerging specifically because of AI. The pattern in history is that automation changes what humans do more than it eliminates the need for humans. The safest position is to become someone who uses AI well — because that person is more valuable, not less.
+
+Question four: Which AI tool should I use?
+
+For general use, start with Claude or ChatGPT — they're the most capable general-purpose tools available right now. For research with real-time information, try Perplexity. For anything inside Google's ecosystem — docs, email, search — Gemini makes sense. Over the next few weeks, you'll develop natural preferences based on your specific use cases. Don't over-optimize this decision early.
+
+Question five: How do I know when AI is right versus wrong?
+
+The short answer: verify anything with real consequences. Check specific facts against primary sources. Trust general explanations more than specific details. And build intuition by using AI in areas where you already have expertise — so you can calibrate when it's accurate and when it drifts.
+
+
+SEGMENT 3 — THE MINDSET SHIFT (28:00–33:00)
+
+I want to close Week 1 with a mindset reframe that I think will serve you for the rest of this series and beyond.
+
+The most important shift is from thinking of AI as a product you consume to thinking of AI as a skill you develop.
+
+Most people approach AI the way they approach a new app. You download it, you poke around, you use it when it's convenient, you move on. This is the consumer relationship.
+
+The people getting extraordinary value from AI have a practitioner relationship. They've invested time in understanding how it works. They've developed specific ways of prompting that reliably produce good results. They've built workflows and habits around their AI use. They iterate and improve over time.
+
+That's what this series is about. Not showing you AI. Teaching you AI as a skill.
+
+You're already seven days in. You have a real foundation. Week 2 is where we get our hands dirty — deep dives on the specific tools, prompt engineering fundamentals, and building your first personal AI workflow.
+
+The conceptual phase is over. The practical phase begins.
+
+
+SEGMENT 4 — YOUR WEEK 1 FINAL CHALLENGE (33:00–35:00)
+
+Your final challenge for Week 1 is the most important one so far.
+
+Explain AI to someone in your life — a family member, a colleague, a friend — who hasn't been through this series. Don't prepare a lecture. Just have a conversation. Start with something like: "I've been learning about AI this week — want to hear what I've found interesting?"
+
+See what questions they ask. Notice what you can answer clearly and where you get stuck. The gaps in your explanation are the gaps in your understanding — and that's incredibly useful information.
+
+Teaching is the fastest way to consolidate learning. And you'll discover that you know a lot more than you think you do after seven days.
+
+I'm proud of you for getting through Week 1. Week 2 starts tomorrow — and that's where things really start to get fun.
+
+See you on Day 8.
+
+
+=====================================================
+END OF WEEK 1 SCRIPTS
+=====================================================
+
+NOTEBOOKLM INSTRUCTIONS:
+1. Copy the text for one episode at a time
+2. Paste into a new NotebookLM notebook as a text source
+3. Click "Audio Overview" on the right panel
+4. Click Generate — wait 1-2 minutes
+5. Play or download your episode audio
+
+TIP: For best audio quality, use one episode per notebook.
+Each episode is approximately 35-40 minutes of audio content.
+
+=====================================================
