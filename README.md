@@ -1,3 +1,13 @@
+# patel-rag-pipeline
+
+⚠️ Legacy AI system
+
+This project has been superseded by:
+
+👉 patel-retrieval-service
+
+
+
 RAG Pipeline — Python + LangChain + Chroma + FastAPI
 A fully‑functional Retrieval‑Augmented Generation (RAG) system built with:
 
